@@ -36,7 +36,7 @@ export default function ContactSection() {
                 <span className="text-primary glow-text">collaborate?</span>
               </h3>
               <p className="text-foreground text-lg mb-8 leading-relaxed">
-                I'm actively seeking internship and full-time opportunities where I can apply my cybersecurity expertise and contribute to robust security architectures and innovative projects.
+                I&apos;m actively seeking internship and full-time opportunities where I can apply my cybersecurity expertise and contribute to robust security architectures and innovative projects.
               </p>
 
               <div className="space-y-4">

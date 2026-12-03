@@ -92,7 +92,7 @@ export default function HeroSection() {
                 <p><span className="text-slate-900 dark:text-white font-bold">&gt;</span> <span className="text-primary">whoami</span></p>
                 <p className="text-slate-800 dark:text-foreground">Arham Khan - Cybersecurity Student</p>
                 <p><span className="text-slate-900 dark:text-white font-bold">&gt;</span> <span className="text-primary">cat</span> mission_statement.txt</p>
-                <p className="text-slate-800 dark:text-foreground leading-relaxed">"To engineer robust monitoring solutions, analyze malware behavior, and safeguard critical infrastructure against emerging cyber threats."</p>
+                <p className="text-slate-800 dark:text-foreground leading-relaxed">&quot;To engineer robust monitoring solutions, analyze malware behavior, and safeguard critical infrastructure against emerging cyber threats.&quot;</p>
                 <p className="animate-pulse"><span className="text-slate-900 dark:text-white font-bold">&gt;</span> _</p>
               </div>
             </div>
